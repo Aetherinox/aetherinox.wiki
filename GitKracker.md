@@ -1,5 +1,7 @@
-# GitKracker
+# GitKracker <!-- omit from toc -->
 This section explains how to setup and use GitKracker.
+GitKracker is a license key generator for the program GitKracken that was developed using `NodeJS` and `Yarn`.
+
 
 
 <div align="center">
@@ -12,7 +14,356 @@ This section explains how to setup and use GitKracker.
 <br />
 
 <br />
-
 <p align="center"><img style="width: 80%;text-align: center;" src="images/gitkracker/preview-1.png"></p>
+<br />
+
+## Table of Contents <!-- omit from toc -->
+- [Clients](#clients)
+  - [GitKracker Desktop Client](#gitkracker-desktop-client)
+    - [Windows](#windows)
+      - [Option 1: NodeJS Patcher](#option-1-nodejs-patcher)
+      - [Option 2: Install Prepatched File](#option-2-install-prepatched-file)
+  - [GitKracker On-Premise Serverless Client](#gitkracker-on-premise-serverless-client)
+    - [Windows](#windows-1)
+    - [Linux](#linux)
+
+<br />
+
+---
+
+<br />
+
+## Clients
+The following is a list of available GitKracken clients you can pick from.
+
+<br />
+
+### GitKracker Desktop Client
+The GitKraken Desktop Client is the normal client that most users will want to utilize. It is a fully functioning alternative to the other popular Git client [Github Desktop](https://desktop.github.com/)
+
+If you are unsure of which client to install, then this Desktop client is very likely the one you'll want.
+
+<br />
+
+To install this client, execute the following file:
+
+| OS | Setup File |
+| --- | --- |
+| Linux | `GitKraken v9.11.0 (Aetherx)\Desktop Client\GitKraken-v9.11.0-linux-x64.deb` |
+| Linux | `GitKraken v9.11.0 (Aetherx)\Desktop Client\GitKraken-v9.11.0-linux-x64.rpm` |
+| MacOS | `GitKraken v9.11.0 (Aetherx)\Desktop Client\GitKraken-v9.11.0-mac-x64.dmg` |
+| Windows | `GitKraken v9.11.0 (Aetherx)\Desktop Client\GitKraken-v9.11.0-win-x64.exe` |
+
+<br />
+
+Once you have installed one of the above clients, close out the program completely.
+
+Next, depending on your operating system, follow the instructions below:
+
+<br />
+
+---
+
+<br />
+
+#### Windows
+We need to apply a patch so that you can have a fully activated **Pro License** for GitKracken.
+
+Before you start doing the steps below, quickly read through them. Several options are given, and you should pick only one choice. Don't do them all.
+
+There are two options for patching GitKracken, you can choose the one you wish to use:
+
+- Option 1: [Patch using NodeJS Patcher](#option-1-nodejs-patcher)
+- Option 2: [Install Pre-Patched File](#option-2-install-prepatched-file)
+
+<br />
+<br />
+
+##### Option 1: NodeJS Patcher
+This method has you patch your copy of GitKracken using an included patcher script which requires a few things to be installed.
+
+First, install `NodeJS`. You can install it either by downloading the install script, or by opening Powershell as an Administrator and running a few commands.
+
+To **download** NodeJS using the install script, download the installer at the URL below. Install only one. If you're running Windows 11, then you need to select the `x64-bit` installer.
+- [NodeJS v21.5.0 x64-bit](https://nodejs.org/dist/v21.5.0/node-v21.5.0-x64.msi)
+- [NodeJS v21.5.0 x32-bit](https://nodejs.org/dist/v21.5.0/node-v21.5.0-x86.msi)
+
+<br />
+
+If you want to install `NodeJS` using **Powershell**, open your Windows Start Menu, type `Powershell`, when you find the icon, right click on it and select `Run As Administrator`.
+
+A window should open, inside that window, execute the command:
+
+```shell
+winget install nodejs
+```
+
+<br />
+
+You should see NodeJS begin installing. If Powershell does nothing or simply returns the character `/`, confirm what version of winget you have installed by running the command:
+
+```shell
+winget --info
+```
+
+If you see it output a version such as `1.2` or `1.3` like the example below:
+
+```console
+Windows Package Manager v1.2.x
+```
+
+This means you are running an extremely old version of winget. At the time of writing these instructions, winget `v1.6` is available, which you need to install by executing the following command in powershell:
+
+```shell
+powershell -command "Add-AppxPackage https://github.com/microsoft/winget-cli/releases/latest/download/Microsoft.DesktopAppInstaller_8wekyb3d8bbwe.msixbundle"
+```
+
+After winget updates, confirm the version you are now running by executing:
+
+```shell
+winget --info
+```
+
+Which should display something similar to:
+
+```console
+Windows Package Manager v1.6.3482
+```
+
+You now have an updated version of winget, go back and try installing NodeJS again:
+
+```shell
+winget install nodejs
+```
+
+You should definitely have nodejs installed now. which you can confirm by running the command:
+
+```shell
+node --version
+```
+
+This should output:
+
+```
+v21.5.0
+```
+
+If Powershell says that it cannot find the cmdlet / command, you may need to completely close Powershell, and then re-open a new Powershell window. Make sure you right click on Powershell and select `Run As Administrator`.
+
+We now need to install `Yarn` which is much easier. First we need to adjust your execution policy so that it will allow you to install Yarn. Run the command:
+
+```shell
+Set-ExecutionPolicy Unrestricted
+```
+
+<br />
+
+The above command should output the following text:
+
+```
+Execution Policy Change
+
+The execution policy helps protect you from scripts that you do not trust. Changing the execution policy might expose
+you to the security risks described in the about_Execution_Policies help topic at
+https:/go.microsoft.com/fwlink/?LinkID=135170. Do you want to change the execution policy?
+
+[Y] Yes  [A] Yes to All  [N] No  [L] No to All  [S] Suspend  [?] Help (default is "N"):
+```
+
+Press the letter `A` for **Yes to All** on your keyboard and press enter.
+
+Then install `Yarn` by running the command:
+
+```shell
+npm install --global yarn
+```
+
+This should install everything you need to now run the patcher.
+
+<br />
+
+---
+
+<br />
+
+##### Option 2: Install Prepatched File
+**WARNING**: This method only works if you have installed `GitKracken v9.11.0`. If you installed GitKracken using an installer you downloaded from GitKracken's official website, you cannot use this method. You must use the [NodeJS Patcher option](#option-1-nodejs-patcher) above.
+
+Your download should have included a pre-patched file called `app.asar` which is located in:
+
+```
+GitKraken v9.11.0 (Aetherx)\Desktop Client\Patch\Prepatched\app.asar
+```
+
+Copy this file and paste it in the folder where your other GitKracken user files are, this should be in:
+
+```
+%LocalAppData%\gitkraken\app-9.11.0\resources
+```
+
+You can go directly to this folder by clicking your Windows Start Menu, and clicking `Run`, then paste the path above and press enter.
+
+Once you are in the above folder, paste the `app.asar` file you copied in the steps above. This should patch your copy of GitKracken.
+
+<br />
+
+---
+
+<br />
+
+### GitKracker On-Premise Serverless Client
+GitKraken Client On-Premise Serverless (also known as GitKraken Stand-Alone or simply GitKraken Serverless) is built for teams and enterprises who work in a disconnected development environment. You get most of the same core GitKraken features, along with these additional benefits:
+
+- For use without internet
+- No account creation required
+- No server installation
+
+<br />
+
+To install this client, execute the following file:
+
+| OS | Setup File |
+| --- | --- |
+| Linux | `GitKraken v9.11.0 (Aetherx)\Serverless Client\GitKraken-v9.11.0-Serverless-linux-x64.deb` |
+| Linux | `GitKraken v9.11.0 (Aetherx)\Serverless Client\GitKraken-v9.11.0-Serverless-linux-x64.rpm` |
+| MacOS | `GitKraken v9.11.0 (Aetherx)\Serverless Client\GitKraken-v9.11.0-Serverless-mac-x64.dmg` |
+| Windows | `GitKraken v9.11.0 (Aetherx)\Serverless Client\GitKraken-v9.11.0-Serverless-windows-x64.exe` |
+
+<br />
+
+Once you have installed one of the above clients, close out the program completely.
+
+<br />
+
+Next, depending on your operating system, follow the instructions below:
+
+<br />
+
+---
+
+<br />
+
+#### Windows
+
+You must apply the license key file. Navigate to the `Patch` folder and copy the `License` binary located in:
+
+```shell
+GitKraken v9.11.0 (Aetherx)\Serverless Client\Patch\Windows\License.exe
+```
+
+Paste the binary file in any folder, and then launch your operating system's `Terminal`, `Command Prompt`, or `Powershell`.
+
+In your newly opened terminal window, change directories to the folder where you just pasted the copied binary file.
+
+```shell
+cd X:\Path\To\Binary\License.exe
+```
+
+Then execute the binary file with the following syntax to generate a new license key:
+
+```shell
+./keygen.exe "Your Name" 1
+```
+
+The command above requires your `name` and `number of users` that the license is valid for. In most cases, just enter `1`.
+
+A `license.dat` file will be generated. 
+
+When you first launch the GitKraken Serverless Client, you will be prompted to load the `.dat` license file that you generated earlier.
+
+You may also want to block the official GitKracken servers from communicating with your machine. You can do this by modifying your Windows `Host` file which is located in:
+
+```shell
+%SystemRoot%\System32\Drivers\etc\hosts
+```
+
+Once the file is open, add the following new rule:
+
+```
+0.0.0.0 release.gitkraken.com
+```
+
+If you want to add this new rule without having to manually open the file, open your Windows Terminal, Command Prompt, or Powershell and copy the multi-line command below, and then paste it into your opened Terminal:
+
+```shell
+(
+echo.
+echo # GitKraken Block Host
+echo 0.0.0.0 release.gitkraken.com
+)>"%SystemRoot%\System32\Drivers\etc\hosts"
+```
+
+You should now be able to launch the GitKracken Serverless Client and it display in the bottom right that you're now using **Pro**.
+
+<br />
+
+---
+
+<br />
+
+#### Linux
+
+You must apply the license key file. Navigate to the `Patch` folder and copy the `License` binary located in:
+
+```shell
+GitKraken v9.11.0 (Aetherx)\Serverless Client\Patch\Linux\License
+```
+
+Paste the binary file in any folder, and then launch your operating system's `Terminal`, `Command Prompt`, or `Powershell`.
+
+In your newly opened terminal window, change directories to the folder where you just pasted the copied binary file.
+
+```shell
+cd \home\username\Path\To\Binary\License
+```
+
+Then set the license binary to be `executable` by running the command:
+```shell
+chmod +x License
+```
+
+Then generate a license key by running the command:
+
+```shell
+./License "Your Name" 1
+```
+
+The command above requires your `name` and `number of users` that the license is valid for. In most cases, just enter `1`.
+
+A `license.dat` file will be generated. 
+
+When you first launch the GitKraken Serverless Client, you will be prompted to load the `.dat` license file that you generated earlier.
+
+You may also want to block the official GitKracken servers from communicating with your machine. You can do this by modifying your Windows `Host` file which is located in:
+
+```shell
+/etc/hosts
+```
+
+Once the file is open, add the following new rule:
+
+```
+0.0.0.0 release.gitkraken.com
+```
+
+If you want to add this new rule without having to manually open the file, open your Linux Terminal and copy the command below, and then paste it into your opened Terminal:
+
+```shell
+echo "0.0.0.0 release.gitkraken.com" | sudo tee /etc/hosts
+```
+
+If you get a **Permission Denied** error, execute the command:
+
+```shell
+su
+```
+
+Then enter your root password, and then try the `echo` command above, again.
+
+You should now be able to launch the GitKracken Serverless Client and it display in the bottom right that you're now using **Pro**.
+
+<br />
+
+---
 
 <br />
