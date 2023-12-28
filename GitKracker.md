@@ -14,7 +14,7 @@ GitKracker is a license key generator for the program GitKracken that was develo
 <br />
 
 <br />
-<p align="center"><img style="width: 80%;text-align: center;" src="images/gitkracker/preview-1.png"></p>
+<p align="center"><img style="width: 80%;text-align: center;" src="images/gitkracker/preview-01.png"></p>
 <br />
 
 ## Table of Contents <!-- omit from toc -->
@@ -148,6 +148,8 @@ This should output:
 v21.5.0
 ```
 
+<br />
+
 If Powershell says that it cannot find the cmdlet / command, you may need to completely close Powershell, and then re-open a new Powershell window. Make sure you right click on Powershell and select `Run As Administrator`.
 
 We now need to install `Yarn` which is much easier. First we need to adjust your execution policy so that it will allow you to install Yarn. Run the command:
@@ -182,12 +184,44 @@ This should install everything you need to now run the patcher.
 
 <br />
 
+Once again, make sure you have a Powershell window open that is ran as Administrator and change directories to the folder where the patcher exists.
+
+```shell
+cd x:\GitKraken v9.11.0 (Aetherx)\Desktop Client\Patch\Patcher\
+```
+
+Replace `x` with the drive you downloaded the files to.
+
+Finally, execute the patcher with the command:
+
+```shell
+yarn gitkracker patch
+```
+
+This command should show the following:
+
+<br />
+
+<p align="center"><img style="width: 90%;text-align: center;" src="images/gitkracker/preview-01.png"></p>
+
+<br />
+
+After the patcher has completed, you can close the window and you should be able to launch GitKraken and see that the license has changed from `Free` to `Pro` in the bottom right corner.
+
+<br />
+
+<p align="center"><img style="width: 90%;text-align: center;" src="images/gitkracker/preview-03.png"></p>
+
+<br />
+
 ---
 
 <br />
 
 ##### Option 2: Install Prepatched File
-**WARNING**: This method only works if you have installed `GitKracken v9.11.0`. If you installed GitKracken using an installer you downloaded from GitKracken's official website, you cannot use this method. You must use the [NodeJS Patcher option](#option-1-nodejs-patcher) above.
+<sup>**WARNING**: This method only works if you have installed `GitKracken v9.11.0`. If you installed GitKracken using an installer you downloaded from GitKracken's official website, you cannot use this method. You must use the [NodeJS Patcher option](#option-1-nodejs-patcher) above.</sup>
+
+<br />
 
 Your download should have included a pre-patched file called `app.asar` which is located in:
 
@@ -195,13 +229,19 @@ Your download should have included a pre-patched file called `app.asar` which is
 GitKraken v9.11.0 (Aetherx)\Desktop Client\Patch\Prepatched\app.asar
 ```
 
+<br />
+
 Copy this file and paste it in the folder where your other GitKracken user files are, this should be in:
 
 ```
 %LocalAppData%\gitkraken\app-9.11.0\resources
 ```
 
+<br />
+
 You can go directly to this folder by clicking your Windows Start Menu, and clicking `Run`, then paste the path above and press enter.
+
+<br />
 
 Once you are in the above folder, paste the `app.asar` file you copied in the steps above. This should patch your copy of GitKracken.
 
