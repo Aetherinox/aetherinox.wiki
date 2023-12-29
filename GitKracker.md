@@ -1,9 +1,11 @@
 <p align="center"><img src="images/gitkracker/banner.png" width="860"></p>
 <h1 align="center"><b>GitKracker</b></h1>
+
 This section explains how to setup and use GitKracker.
 GitKracker is a license key generator for the program GitKracken that was developed using `NodeJS` and `Yarn`.
 
 <br />
+
 <br />
 
 <div align="center">
@@ -13,6 +15,7 @@ GitKracker is a license key generator for the program GitKracken that was develo
 </div>
 
 <br />
+
 <br />
 
 <br />
