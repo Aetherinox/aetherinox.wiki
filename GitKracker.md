@@ -307,7 +307,7 @@ GitKraken v9.11.0 (Aetherx)\GitKraken\Desktop Client\Patch\Prepatched\Windows\ap
 
 <br />
 
-Copy the above mentioned file and paste it in the folder where your other GitKracken user files are, this should be in:
+Copy `app.asar` in the `Prepatched` folder and then navigate to:
 
 ```
 %LocalAppData%\gitkraken\app-9.11.0\resources
@@ -319,7 +319,19 @@ You can go directly to this folder by clicking your Windows Start Menu, and clic
 
 <br />
 
-Once you are in the above folder, paste the `app.asar` file you copied in the steps above. This should patch your copy of GitKracken.
+It is highly recommended that when you go to the `resources` folder, you backup the existing `app.asar` by renaming it to `app.asar.backup`.
+
+<br />
+
+Then paste the `app.asar` file you copied in the steps above. This should patch your copy of GitKracken.
+
+<br />
+
+Launch GitKracken, and you should now see **Pro** in the bottom right corner:
+
+<br />
+
+<p align="center"><img style="width: 90%;text-align: center;" src="images/gitkracker/preview-06.png"></p>
 
 <br /><br />
 
@@ -500,7 +512,7 @@ Your download should have included a pre-patched file called `app.asar` which is
 
 <br />
 
-Copy the above mentioned file and paste it in the folder where your other GitKracken user files are, this should be in:
+Copy `app.asar` in the `Prepatched` folder and then navigate to:
 
 ```
 /usr/share/gitkraken/resources/
@@ -508,17 +520,33 @@ Copy the above mentioned file and paste it in the folder where your other GitKra
 
 <br />
 
-You can go directly to this folder by clicking your Windows Start Menu, and clicking `Run`, then paste the path above and press enter.
+It is highly recommended that when you go to the `resources` folder, you backup the existing `app.asar` by renaming it to `app.asar.backup`.
 
 <br />
 
-Once you are in the above folder, paste the `app.asar` file you copied in the steps above. This should patch your copy of GitKracken.
+Then paste the `app.asar` file you copied in the steps above. This should patch your copy of GitKracken.
 
 <br />
+
+Launch GitKracken, and you should now see **Pro** in the bottom right corner:
+
+<br />
+
+<p align="center"><img style="width: 90%;text-align: center;" src="images/gitkracker/preview-06.png"></p>
+
+<br /><br />
+
+<div align="center">
+
+**[`^        back to top        ^`](#table-of-contents-)**
+
+</div>
+
+<br /><br />
 
 ---
 
-<br />
+<br /><br />
 
 ## GitKracker On-Premise Serverless Client
 GitKraken Client On-Premise Serverless (also known as GitKraken Stand-Alone or simply GitKraken Serverless) is built for teams and enterprises who work in a disconnected development environment. You get most of the same core GitKraken features, along with these additional benefits:
