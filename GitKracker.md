@@ -48,7 +48,7 @@ If you are unsure of which client to install, then this Desktop client is very l
 
 <br />
 
-To install this client, execute the following file:
+To install this client, execute one of the below files. They are located in the package you downloaded with the patcher:
 
 | OS | Setup File |
 | --- | --- |
@@ -462,7 +462,7 @@ GitKraken Client On-Premise Serverless (also known as GitKraken Stand-Alone or s
 
 <br />
 
-To install this client, execute the following file:
+To install this client, execute one of the below files. They are located in the package you downloaded with the patcher:
 
 | OS | Setup File |
 | --- | --- |
