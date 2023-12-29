@@ -1,4 +1,5 @@
-# GitKracker <!-- omit from toc -->
+<p align="center"><img src="images/gitkracker/banner.png" width="860"></p>
+<h1 align="center"><b>GitKracker</b></h1>
 This section explains how to setup and use GitKracker.
 GitKracker is a license key generator for the program GitKracken that was developed using `NodeJS` and `Yarn`.
 
@@ -23,7 +24,7 @@ GitKracker is a license key generator for the program GitKracken that was develo
 - [Clients](#clients)
   - [GitKracker Desktop Client](#gitkracker-desktop-client)
     - [Windows](#windows)
-      - [Option 1 - NodeJS Patcher](#option-1---nodejs-patcher)
+        - [Option 1 - NodeJS Patcher](#option-1---nodejs-patcher)
       - [Option 2 - Install Prepatched File](#option-2---install-prepatched-file)
     - [Linux](#linux)
       - [Option 1 - NodeJS Patcher](#option-1---nodejs-patcher-1)
@@ -38,7 +39,7 @@ GitKracker is a license key generator for the program GitKracken that was develo
 
 <br />
 
-## Compatibility
+# Compatibility
 GitKracker has been tested and works with the following versions of GitKracken:
 - v7.x.x
 - v8.x.x
@@ -58,12 +59,12 @@ GitKracker has been tested and works with the following versions of GitKracken:
 
 <br /><br />
 
-## Clients
+# Clients
 The following is a list of available GitKracken clients you can pick from.
 
 <br />
 
-### GitKracker Desktop Client
+## GitKracker Desktop Client
 The GitKraken Desktop Client is the normal client that most users will want to utilize. It is a fully functioning alternative to the other popular Git client [Github Desktop](https://desktop.github.com/)
 
 If you are unsure of which client to install, then this Desktop client is very likely the one you'll want.
@@ -99,7 +100,7 @@ Next, depending on your operating system, follow the instructions below:
 
 <br /><br />
 
-#### Windows
+### Windows
 We need to apply a patch so that you can have a fully activated **Pro License** for GitKracken.
 
 Before you start doing the steps below, quickly read through them. Several options are given, and you should pick only one choice. Don't do them all.
@@ -277,7 +278,7 @@ After the patcher has completed, you can close the window and you should be able
 
 <br /><br />
 
-##### Option 2 - Install Prepatched File
+#### Option 2 - Install Prepatched File
 <sup>**WARNING**: This method only works if you have install `GitKracken v9.11.0`. If you install GitKracken using an installer you downloaded from GitKracken's official website and the version number is different; you cannot use this method. You must use the [NodeJS Patcher option](#option-1---nodejs-patcher) above and patch your own new version.</sup>
 
 <br />
@@ -322,7 +323,7 @@ Once you are in the above folder, paste the `app.asar` file you copied in the st
 
 <br /><br />
 
-#### Linux
+### Linux
 We need to apply a patch so that you can have a fully activated **Pro License** for GitKracken.
 
 Before you start doing the steps below, quickly read through them. Several options are given, and you should pick only one choice. Don't do them all.
@@ -335,7 +336,7 @@ There are two options for patching GitKracken, you can choose the one you wish t
 <br />
 <br />
 
-##### Option 1 - NodeJS Patcher
+#### Option 1 - NodeJS Patcher
 Before completing these steps, ensure you following the steps in the [previous section](#gitkracker-desktop-client). You must have GitKracken installed and fully closed before you continue.
 
 This method has you patch your copy of GitKracken using an included patcher script which requires a few things to be installed.
@@ -470,7 +471,7 @@ After the patcher has completed, you can close the window and you should be able
 
 <br /><br />
 
-##### Option 2 - Install Prepatched File
+#### Option 2 - Install Prepatched File
 <sup>**WARNING**: This method only works if you have install `GitKracken v9.11.0`. If you install GitKracken using an installer you downloaded from GitKracken's official website and the version number is different; you cannot use this method. You must use the [NodeJS Patcher option](#option-1---nodejs-patcher-1) above and patch your own new version.</sup>
 
 <br />
@@ -507,7 +508,7 @@ Once you are in the above folder, paste the `app.asar` file you copied in the st
 
 <br />
 
-### GitKracker On-Premise Serverless Client
+## GitKracker On-Premise Serverless Client
 GitKraken Client On-Premise Serverless (also known as GitKraken Stand-Alone or simply GitKraken Serverless) is built for teams and enterprises who work in a disconnected development environment. You get most of the same core GitKraken features, along with these additional benefits:
 
 - For use without internet
@@ -547,7 +548,7 @@ Next, depending on your operating system, follow the instructions below:
 
 <br /><br />
 
-#### Windows
+### Windows
 
 You must apply the license key file. Navigate to the `Patch` folder and copy the `License` binary located in:
 
@@ -613,7 +614,7 @@ You should now be able to launch the GitKracken Serverless Client and it display
 
 <br /><br />
 
-#### Linux
+### Linux
 
 You must apply the license key file. Navigate to the `Patch` folder and copy the `License` binary located in:
 
