@@ -194,12 +194,20 @@ You should definitely have nodejs installed now. which you can confirm by runnin
 
 ```shell
 node --version
+npm --version
 ```
+
+<br />
+
+<p align="center"><img style="width: 50%;text-align: center;" src="images/gitkracker/howto-02.gif"></p>
+
+<br />
 
 This should output:
 
 ```
 v21.5.0
+v10.2.4
 ```
 
 <br />
@@ -430,7 +438,7 @@ npm --version
 
 <br />
 
-<p align="center"><img style="width: 50%;text-align: center;" src="images/gitkracker/howto-02.gif"></p>
+<p align="center"><img style="width: 50%;text-align: center;" src="images/gitkracker/howto-03.gif"></p>
 
 <br />
 
