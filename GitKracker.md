@@ -296,12 +296,46 @@ This method has you patch your copy of GitKracken using an included patcher scri
 
 First, install `NodeJS`. You can install it either by downloading the install script, or by opening the Linux Terminal and running a few commands.
 
+To download NodeJS using the install script, download the installer at the URL below.
+- [NodeJS v21.5.0 Linux x64-bit](https://nodejs.org/dist/v21.5.0/node-v21.5.0-linux-x64.tar.gz)
+
 <br />
 
-If you want to install `NodeJS` using **Terminal**, open your Linux terminal and run the following command:
+If you want to install `NodeJS` using **Terminal**, open your Linux terminal and run the following commands in order:
 
 ```shell
-sudo apt install nodejs npm
+sudo apt-get update
+```
+
+```shell
+sudo apt-get install -y ca-certificates curl gnupg
+```
+
+```shell
+sudo mkdir -p /etc/apt/keyrings
+```
+
+```shell
+curl -fsSL https://deb.nodesource.com/gpgkey/nodesource-repo.gpg.key | sudo gpg --dearmor -o /etc/apt/keyrings/nodesource.gpg
+```
+
+Then in your terminal, paste the line below to tell the system what version of NodeJS to install:
+
+```shell
+NODE_MAJOR=21
+```
+
+Then add the NodeJS repository by executing the below command:
+
+```shell
+echo "deb [arch=amd64 signed-by=/etc/apt/keyrings/nodesource.gpg] https://deb.nodesource.com/node_$NODE_MAJOR.x nodistro main" | sudo tee /etc/apt/sources.list.d/nodesource.list
+```
+
+Now install NodeJS:
+
+```
+sudo apt-get update
+sudo apt-get install nodejs -y
 ```
 
 Follow the on-screen prompts to confirm the download by pressing `Y`. Once everything is installed, you can confirm NodeJS is installed by running:
@@ -314,11 +348,11 @@ npm --version
 Which should output:
 
 ```shell
-v18.13.0
-v9.2.0
+v21.5.0
+v10.2.4
 ```
 
-This patcher has been confirmed to work on NodeJS v16, v18, v20, and v21, so v18 will work fine.
+This patcher has been confirmed to work on NodeJS v16, v18, v20, and v21.
 
 Next, install `Yarn` with the command:
 
