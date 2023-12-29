@@ -19,6 +19,7 @@ GitKracker is a license key generator for the program GitKracken that was develo
 <br />
 
 ## Table of Contents <!-- omit from toc -->
+- [Compatibility](#compatibility)
 - [Clients](#clients)
   - [GitKracker Desktop Client](#gitkracker-desktop-client)
     - [Windows](#windows)
@@ -30,6 +31,18 @@ GitKracker is a license key generator for the program GitKracken that was develo
   - [GitKracker On-Premise Serverless Client](#gitkracker-on-premise-serverless-client)
     - [Windows](#windows-1)
     - [Linux](#linux-1)
+
+<br />
+
+---
+
+<br />
+
+## Compatibility
+GitKracker has been tested and works with the following versions of GitKracken:
+- v7.x.x
+- v8.x.x
+- v9.x.x
 
 <br />
 
