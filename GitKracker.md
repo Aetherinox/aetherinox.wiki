@@ -1,6 +1,8 @@
 <p align="center"><img src="images/gitkracker/banner.png" width="860"></p>
 <h1 align="center"><b>GitKracker</b></h1>
 
+<br />
+
 This section explains how to setup and use GitKracker.
 GitKracker is a license key generator for the program GitKracken that was developed using `NodeJS` and `Yarn`.
 
@@ -593,7 +595,9 @@ You may also want to block the official GitKracken servers from communicating wi
 Once the file is open, add the following new rule:
 
 ```
-0.0.0.0 release.gitkraken.com
+0.0.0.0 release.gitkraken.com 
+0.0.0.0 api.gitkraken.com 
+0.0.0.0 gloapi.gitkraken.com 
 ```
 
 If you want to add this new rule without having to manually open the file, open your Windows Terminal, Command Prompt, or Powershell and copy the multi-line command below, and then paste it into your opened Terminal:
@@ -603,6 +607,8 @@ If you want to add this new rule without having to manually open the file, open 
 echo.
 echo # GitKraken Block Host
 echo 0.0.0.0 release.gitkraken.com
+echo 0.0.0.0 api.gitkraken.com 
+echo 0.0.0.0 gloapi.gitkraken.com 
 )>"%SystemRoot%\System32\Drivers\etc\hosts"
 ```
 
@@ -664,13 +670,17 @@ You may also want to block the official GitKracken servers from communicating wi
 Once the file is open, add the following new rule:
 
 ```
-0.0.0.0 release.gitkraken.com
+0.0.0.0 release.gitkraken.com 
+0.0.0.0 api.gitkraken.com 
+0.0.0.0 gloapi.gitkraken.com 
 ```
 
 If you want to add this new rule without having to manually open the file, open your Linux Terminal and copy the command below, and then paste it into your opened Terminal:
 
 ```shell
 echo "0.0.0.0 release.gitkraken.com" | sudo tee /etc/hosts
+echo "0.0.0.0 api.gitkraken.com " | sudo tee /etc/hosts
+echo "0.0.0.0 gloapi.gitkraken.com  " | sudo tee /etc/hosts
 ```
 
 If you get a **Permission Denied** error, execute the command:
