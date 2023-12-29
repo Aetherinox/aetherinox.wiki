@@ -76,8 +76,8 @@ Before you start doing the steps below, quickly read through them. Several optio
 
 There are two options for patching GitKracken, you can choose the one you wish to use:
 
-- Option 1: [Patch using NodeJS Patcher](#windows-option-1-nodejs-patcher)
-- Option 2: [Install Pre-Patched File](#windows-option-2-install-prepatched-file)
+- Option 1: [Patch using NodeJS Patcher](#windows-option-1---nodejs-patcher)
+- Option 2: [Install Pre-Patched File](#windows-option-2---install-prepatched-file)
 
 <br />
 <br />
@@ -234,7 +234,7 @@ After the patcher has completed, you can close the window and you should be able
 <br />
 
 ##### Windows: Option 2 - Install Prepatched File
-<sup>**WARNING**: This method only works if you have install `GitKracken v9.11.0`. If you install GitKracken using an installer you downloaded from GitKracken's official website and the version number is different; you cannot use this method. You must use the [NodeJS Patcher option](#option-1-nodejs-patcher) above and patch your own new version.</sup>
+<sup>**WARNING**: This method only works if you have install `GitKracken v9.11.0`. If you install GitKracken using an installer you downloaded from GitKracken's official website and the version number is different; you cannot use this method. You must use the [NodeJS Patcher option](#windows-option-1---nodejs-patcher) above and patch your own new version.</sup>
 
 <br />
 
@@ -273,8 +273,8 @@ Before you start doing the steps below, quickly read through them. Several optio
 
 There are two options for patching GitKracken, you can choose the one you wish to use:
 
-- Option 1: [Patch using NodeJS Patcher](#option-1-nodejs-patcher)
-- Option 2: [Install Pre-Patched File](#option-2-install-prepatched-file)
+- Option 1: [Patch using NodeJS Patcher](#linux-option-1---nodejs-patcher)
+- Option 2: [Install Pre-Patched File](#linux-option-2---install-prepatched-file)
 
 <br />
 <br />
@@ -357,7 +357,7 @@ If the patcher runs successfully, you should see:
 <br />
 
 ##### Option 2: Install Prepatched File
-<sup>**WARNING**: This method only works if you have install `GitKracken v9.11.0`. If you install GitKracken using an installer you downloaded from GitKracken's official website and the version number is different; you cannot use this method. You must use the [NodeJS Patcher option](#option-1-nodejs-patcher) above and patch your own new version.</sup>
+<sup>**WARNING**: This method only works if you have install `GitKracken v9.11.0`. If you install GitKracken using an installer you downloaded from GitKracken's official website and the version number is different; you cannot use this method. You must use the [NodeJS Patcher option](#linux-option-1---nodejs-patcher) above and patch your own new version.</sup>
 
 <br />
 
