@@ -234,7 +234,7 @@ After the patcher has completed, you can close the window and you should be able
 <br />
 
 ##### Option 2 - Install Prepatched File
-<sup>**WARNING**: This method only works if you have install `GitKracken v9.11.0`. If you install GitKracken using an installer you downloaded from GitKracken's official website and the version number is different; you cannot use this method. You must use the [NodeJS Patcher option](#windows-option-1---nodejs-patcher) above and patch your own new version.</sup>
+<sup>**WARNING**: This method only works if you have install `GitKracken v9.11.0`. If you install GitKracken using an installer you downloaded from GitKracken's official website and the version number is different; you cannot use this method. You must use the [NodeJS Patcher option](#option-1---nodejs-patcher) above and patch your own new version.</sup>
 
 <br />
 
@@ -357,7 +357,7 @@ If the patcher runs successfully, you should see:
 <br />
 
 ##### Option 2 - Install Prepatched File
-<sup>**WARNING**: This method only works if you have install `GitKracken v9.11.0`. If you install GitKracken using an installer you downloaded from GitKracken's official website and the version number is different; you cannot use this method. You must use the [NodeJS Patcher option](#linux-option-1---nodejs-patcher) above and patch your own new version.</sup>
+<sup>**WARNING**: This method only works if you have install `GitKracken v9.11.0`. If you install GitKracken using an installer you downloaded from GitKracken's official website and the version number is different; you cannot use this method. You must use the [NodeJS Patcher option](#option-1---nodejs-patcher-1) above and patch your own new version.</sup>
 
 <br />
 
