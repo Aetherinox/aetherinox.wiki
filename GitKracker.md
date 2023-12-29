@@ -698,7 +698,7 @@ You should now be able to launch the GitKracken Client and it display in the bot
 <br />
 
 **A Note About The License Generator Included:**
-It was not developed by Aetherinox. I have used it, but the internal components of it are unknown. From the checks I've done on the file, it appears safe and makes no outside calls to any servers / websites. Windows Defender will however hit on this file, so if you transfer it to your computer, you may have to add an exception rule / allow it. It is the same patch that is used in GitKracken Serverless 0-Day Releases.
+The Serverless client patch (`License.exe` was not developed by Aetherinox. I have used it, but the internal components of it are unknown. From the checks I've done on the file, it appears safe and makes no outside calls to any servers / websites. Windows Defender will however hit on this file, so if you transfer it to your computer, you may have to add an exception rule / allow it. It is the same patch that is used in GitKracken Serverless 0-Day Releases.
 
 <br />
 
