@@ -23,9 +23,12 @@ GitKracker is a license key generator for the program GitKracken that was develo
     - [Windows](#windows)
       - [Option 1: NodeJS Patcher](#option-1-nodejs-patcher)
       - [Option 2: Install Prepatched File](#option-2-install-prepatched-file)
+    - [Linux](#linux)
+      - [Option 1: NodeJS Patcher](#option-1-nodejs-patcher-1)
+      - [Option 2: Install Prepatched File](#option-2-install-prepatched-file-1)
   - [GitKracker On-Premise Serverless Client](#gitkracker-on-premise-serverless-client)
     - [Windows](#windows-1)
-    - [Linux](#linux)
+    - [Linux](#linux-1)
 
 <br />
 
@@ -206,20 +209,32 @@ This command should show the following:
 
 <br />
 
+The patcher will also create a backup of your original `app.asar` file and place the backup next to the original in the directory:
+
+```shell
+%LocalAppData%\gitkraken\app-9.11.0\resources\app.asar.XXXXXXXXXXXX.backup
+```
+
+<br />
+
+Replace `app-9.11.0` with the version you are installing in case you run this patcher on a newer version than when this documentation was written.
+
+<br />
+
 After the patcher has completed, you can close the window and you should be able to launch GitKraken and see that the license has changed from `Free` to `Pro` in the bottom right corner.
 
 <br />
 
 <p align="center"><img style="width: 90%;text-align: center;" src="images/gitkracker/preview-03.png"></p>
 
-<br />
+<br >
 
 ---
 
 <br />
 
 ##### Option 2: Install Prepatched File
-<sup>**WARNING**: This method only works if you have installed `GitKracken v9.11.0`. If you installed GitKracken using an installer you downloaded from GitKracken's official website, you cannot use this method. You must use the [NodeJS Patcher option](#option-1-nodejs-patcher) above.</sup>
+<sup>**WARNING**: This method only works if you have install `GitKracken v9.11.0`. If you install GitKracken using an installer you downloaded from GitKracken's official website and the version number is different; you cannot use this method. You must use the [NodeJS Patcher option](#option-1-nodejs-patcher) above and patch your own new version.</sup>
 
 <br />
 
@@ -231,10 +246,133 @@ GitKraken v9.11.0 (Aetherx)\Desktop Client\Patch\Prepatched\app.asar
 
 <br />
 
-Copy this file and paste it in the folder where your other GitKracken user files are, this should be in:
+Copy the above mentioned file and paste it in the folder where your other GitKracken user files are, this should be in:
 
 ```
 %LocalAppData%\gitkraken\app-9.11.0\resources
+```
+
+<br />
+
+You can go directly to this folder by clicking your Windows Start Menu, and clicking `Run`, then paste the path above and press enter.
+
+<br />
+
+Once you are in the above folder, paste the `app.asar` file you copied in the steps above. This should patch your copy of GitKracken.
+
+<br />
+
+---
+
+<br />
+
+#### Linux
+We need to apply a patch so that you can have a fully activated **Pro License** for GitKracken.
+
+Before you start doing the steps below, quickly read through them. Several options are given, and you should pick only one choice. Don't do them all.
+
+There are two options for patching GitKracken, you can choose the one you wish to use:
+
+- Option 1: [Patch using NodeJS Patcher](#option-1-nodejs-patcher)
+- Option 2: [Install Pre-Patched File](#option-2-install-prepatched-file)
+
+<br />
+<br />
+
+##### Option 1: NodeJS Patcher
+This method has you patch your copy of GitKracken using an included patcher script which requires a few things to be installed.
+
+First, install `NodeJS`. You can install it either by downloading the install script, or by opening the Linux Terminal and running a few commands.
+
+<br />
+
+If you want to install `NodeJS` using **Terminal**, open your Linux terminal and run the following command:
+
+```shell
+sudo apt install nodejs npm
+```
+
+Follow the on-screen prompts to confirm the download by pressing `Y`. Once everything is installed, you can confirm NodeJS is installed by running:
+
+```shell
+node --version
+npm --version
+```
+
+Which should output:
+
+```shell
+v18.13.0
+v9.2.0
+```
+
+This patcher has been confirmed to work on NodeJS v16, v18, v20, and v21, so v18 will work fine.
+
+Next, install `Yarn` with the command:
+
+```shell
+sudo npm install -g yarn
+```
+
+Next, we need to run our patcher. Make sure that you have GitKraken installed on your system, if not, do that before you proceed to run the patcher with the instructions below.
+
+If you don't have GitKraken installed and attempt to run the patcher, you will receive the following error:
+
+<br />
+
+<p align="center"><img style="width: 90%;text-align: center;" src="images/gitkracker/preview-04.png"></p>
+
+<br />
+
+Change directories in terminal to the location where you have the patcher:
+
+```shell
+cd "\path\to\GitKraken v9.11.0 (Aetherx)\Desktop Client\Patch\Patcher"
+```
+
+and then execute the yarn command to build:
+
+```shell
+yarn build
+```
+
+And finally, run the patcher:
+
+```shell
+sudo yarn gitkracker patch
+```
+
+<br />
+
+If the patcher runs successfully, you should see:
+
+<br />
+
+<p align="center"><img style="width: 90%;text-align: center;" src="images/gitkracker/preview-05.png"></p>
+
+<br >
+
+---
+
+<br />
+
+##### Option 2: Install Prepatched File
+<sup>**WARNING**: This method only works if you have install `GitKracken v9.11.0`. If you install GitKracken using an installer you downloaded from GitKracken's official website and the version number is different; you cannot use this method. You must use the [NodeJS Patcher option](#option-1-nodejs-patcher) above and patch your own new version.</sup>
+
+<br />
+
+Your download should have included a pre-patched file called `app.asar` which is located in:
+
+```
+GitKraken v9.11.0 (Aetherx)\Desktop Client\Patch\Prepatched\app.asar
+```
+
+<br />
+
+Copy the above mentioned file and paste it in the folder where your other GitKracken user files are, this should be in:
+
+```
+/usr/share/gitkraken/resources/
 ```
 
 <br />
@@ -354,7 +492,7 @@ Paste the binary file in any folder, and then launch your operating system's `Te
 In your newly opened terminal window, change directories to the folder where you just pasted the copied binary file.
 
 ```shell
-cd \home\username\Path\To\Binary\License
+cd /home/username/Path/To/Binary/License
 ```
 
 Then set the license binary to be `executable` by running the command:
