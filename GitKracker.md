@@ -641,7 +641,7 @@ Then paste the `app.asar` file you copied in the steps above. This should patch 
 After the patcher has completed, you may also want to block the official GitKracken servers from communicating with your machine. You can do this by modifying your Windows `Host` file which is located in:
 
 ```shell
-%SystemRoot%\System32\Drivers\etc\hosts
+/etc/hosts
 ```
 
 Once the file is open, add the following new rule:
@@ -652,17 +652,21 @@ Once the file is open, add the following new rule:
 0.0.0.0 gloapi.gitkraken.com 
 ```
 
-If you want to add this new rule without having to manually open the file, open your Windows Terminal, Command Prompt, or Powershell and copy the multi-line command below, and then paste it into your opened Terminal:
+If you want to add this new rule without having to manually open the file, open your Linux Terminal and copy the command below, and then paste it into your opened Terminal:
 
 ```shell
-(
-echo.
-echo # GitKraken Block Host
-echo 0.0.0.0 release.gitkraken.com
-echo 0.0.0.0 api.gitkraken.com 
-echo 0.0.0.0 gloapi.gitkraken.com 
-)>"%SystemRoot%\System32\Drivers\etc\hosts"
+echo "0.0.0.0 release.gitkraken.com" | sudo tee /etc/hosts
+echo "0.0.0.0 api.gitkraken.com " | sudo tee /etc/hosts
+echo "0.0.0.0 gloapi.gitkraken.com  " | sudo tee /etc/hosts
 ```
+
+If you get a **Permission Denied** error, execute the command:
+
+```shell
+su
+```
+
+Then enter your root password, and then try the `echo` command above, again.
 
 You should now be able to launch the GitKracken Client and it display in the bottom right that you're now using **Pro**.
 
