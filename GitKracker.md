@@ -350,7 +350,21 @@ If the patcher runs successfully, you should see:
 
 <p align="center"><img style="width: 90%;text-align: center;" src="images/gitkracker/preview-05.png"></p>
 
-<br >
+<br />
+
+The patcher will also create a backup of your original app.asar file and place the backup next to the original in the directory:
+
+```shell
+/usr/share/gitkraken/resources/app.asar.XXXXXXXXXXXX.backup
+```
+
+After the patcher has completed, you can close the window and you should be able to launch GitKraken and see that the license has changed from Free to Pro in the bottom right corner.
+
+<br />
+
+<p align="center"><img style="width: 90%;text-align: center;" src="images/gitkracker/preview-06.png"></p>
+
+<br />
 
 ---
 
