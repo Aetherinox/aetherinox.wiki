@@ -140,6 +140,12 @@ To **download** NodeJS using the install script, download the installer at the U
 
 If you want to install `NodeJS` using **Powershell**, open your Windows Start Menu, type `Powershell`, when you find the icon, right click on it and select `Run As Administrator`.
 
+<br />
+
+<p align="center"><img style="width: 30%;text-align: center;" src="images/gitkracker/howto-01.png"></p>
+
+<br />
+
 A window should open, inside that window, execute the command:
 
 ```shell
@@ -199,6 +205,12 @@ v21.5.0
 <br />
 
 If Powershell says that it cannot find the cmdlet / command, you may need to completely close Powershell, and then re-open a new Powershell window. Make sure you right click on Powershell and select `Run As Administrator`.
+
+<br />
+
+<p align="center"><img style="width: 30%;text-align: center;" src="images/gitkracker/howto-01.png"></p>
+
+<br />
 
 We now need to install `Yarn` which is much easier. First we need to adjust your execution policy so that it will allow you to install Yarn. Run the command:
 
