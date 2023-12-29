@@ -34,7 +34,7 @@ GitKracker is a license key generator for the program GitKracken that was develo
     - [Linux](#linux)
       - [Option 1 - Patcher](#option-1---patcher-1)
       - [Option 2 - Prepatched](#option-2---prepatched-1)
-  - [On-Premise Serverless Client](#on-premise-serverless-client)
+  - [Serverless Client](#serverless-client)
     - [Windows](#windows-1)
     - [Linux](#linux-1)
 
@@ -70,7 +70,7 @@ The following is a list of available GitKracken clients you can pick from.
 | Client | Desc | View Instructions |
 | --- | --- | --- |
 | [GitKraken Desktop Client](#desktop-client) | Normal client that most users will want to utilize | [here](#desktop-client)
-| [GitKraken Serverless Client](#on-premise-serverless-client) | For teams and enterprises who work in a disconnected development environment | [here](#on-premise-serverless-client)
+| [GitKraken Serverless Client](#serverless-client) | For teams and enterprises who work in a disconnected development environment | [here](#serverless-client)
 
 <br />
 
@@ -688,7 +688,7 @@ You should now be able to launch the GitKracken Client and it display in the bot
 
 <br /><br />
 
-## On-Premise Serverless Client
+## Serverless Client
 **GitKraken Client On-Premise Serverless** (also known as GitKraken Stand-Alone or simply GitKraken Serverless) is built for teams and enterprises who work in a disconnected development environment. You get most of the same core GitKraken features, along with these additional benefits:
 
 - For use without internet
