@@ -90,8 +90,8 @@ Before you start doing the steps below, quickly read through them. Several optio
 
 There are two options for patching GitKracken, you can choose the one you wish to use:
 
-- Option 1: [Patch using NodeJS Patcher](#windows-option-1---nodejs-patcher)
-- Option 2: [Install Pre-Patched File](#windows-option-2---install-prepatched-file)
+- Option 1: [Patch using NodeJS Patcher](#option-1---nodejs-patcher)
+- Option 2: [Install Pre-Patched File](#option-2---install-prepatched-file)
 
 <br />
 <br />
@@ -297,8 +297,8 @@ Before you start doing the steps below, quickly read through them. Several optio
 
 There are two options for patching GitKracken, you can choose the one you wish to use:
 
-- Option 1: [Patch using NodeJS Patcher](#linux-option-1---nodejs-patcher)
-- Option 2: [Install Pre-Patched File](#linux-option-2---install-prepatched-file)
+- Option 1: [Patch using NodeJS Patcher](#option-1---nodejs-patcher-1)
+- Option 2: [Install Pre-Patched File](#option-2---install-prepatched-file-1)
 
 <br />
 <br />
