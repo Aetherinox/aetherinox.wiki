@@ -44,11 +44,19 @@ GitKracker has been tested and works with the following versions of GitKracken:
 - v8.x.x
 - v9.x.x
 
-<br />
+<br /><br />
+
+<div align="center">
+
+**[`^        back to top        ^`](#table-of-contents-)**
+
+</div>
+
+<br /><br />
 
 ---
 
-<br />
+<br /><br />
 
 ## Clients
 The following is a list of available GitKracken clients you can pick from.
@@ -77,11 +85,19 @@ Once you have installed one of the above clients, close out the program complete
 
 Next, depending on your operating system, follow the instructions below:
 
-<br />
+<br /><br />
+
+<div align="center">
+
+**[`^        back to top        ^`](#table-of-contents-)**
+
+</div>
+
+<br /><br />
 
 ---
 
-<br />
+<br /><br />
 
 #### Windows
 We need to apply a patch so that you can have a fully activated **Pro License** for GitKracken.
@@ -247,11 +263,19 @@ After the patcher has completed, you can close the window and you should be able
 
 <p align="center"><img style="width: 90%;text-align: center;" src="images/gitkracker/preview-03.png"></p>
 
-<br >
+<br /><br />
+
+<div align="center">
+
+**[`^        back to top        ^`](#table-of-contents-)**
+
+</div>
+
+<br /><br />
 
 ---
 
-<br />
+<br /><br />
 
 ##### Option 2 - Install Prepatched File
 <sup>**WARNING**: This method only works if you have install `GitKracken v9.11.0`. If you install GitKracken using an installer you downloaded from GitKracken's official website and the version number is different; you cannot use this method. You must use the [NodeJS Patcher option](#option-1---nodejs-patcher) above and patch your own new version.</sup>
@@ -284,11 +308,19 @@ You can go directly to this folder by clicking your Windows Start Menu, and clic
 
 Once you are in the above folder, paste the `app.asar` file you copied in the steps above. This should patch your copy of GitKracken.
 
-<br />
+<br /><br />
+
+<div align="center">
+
+**[`^        back to top        ^`](#table-of-contents-)**
+
+</div>
+
+<br /><br />
 
 ---
 
-<br />
+<br /><br />
 
 #### Linux
 We need to apply a patch so that you can have a fully activated **Pro License** for GitKracken.
@@ -424,11 +456,19 @@ After the patcher has completed, you can close the window and you should be able
 
 <p align="center"><img style="width: 90%;text-align: center;" src="images/gitkracker/preview-06.png"></p>
 
-<br />
+<br /><br />
+
+<div align="center">
+
+**[`^        back to top        ^`](#table-of-contents-)**
+
+</div>
+
+<br /><br />
 
 ---
 
-<br />
+<br /><br />
 
 ##### Option 2 - Install Prepatched File
 <sup>**WARNING**: This method only works if you have install `GitKracken v9.11.0`. If you install GitKracken using an installer you downloaded from GitKracken's official website and the version number is different; you cannot use this method. You must use the [NodeJS Patcher option](#option-1---nodejs-patcher-1) above and patch your own new version.</sup>
@@ -493,11 +533,19 @@ Once you have installed one of the above clients, close out the program complete
 
 Next, depending on your operating system, follow the instructions below:
 
-<br />
+<br /><br />
+
+<div align="center">
+
+**[`^        back to top        ^`](#table-of-contents-)**
+
+</div>
+
+<br /><br />
 
 ---
 
-<br />
+<br /><br />
 
 #### Windows
 
@@ -551,11 +599,19 @@ echo 0.0.0.0 release.gitkraken.com
 
 You should now be able to launch the GitKracken Serverless Client and it display in the bottom right that you're now using **Pro**.
 
-<br />
+<br /><br />
+
+<div align="center">
+
+**[`^        back to top        ^`](#table-of-contents-)**
+
+</div>
+
+<br /><br />
 
 ---
 
-<br />
+<br /><br />
 
 #### Linux
 
@@ -618,8 +674,16 @@ Then enter your root password, and then try the `echo` command above, again.
 
 You should now be able to launch the GitKracken Serverless Client and it display in the bottom right that you're now using **Pro**.
 
-<br />
+<br /><br />
+
+<div align="center">
+
+**[`^        back to top        ^`](#table-of-contents-)**
+
+</div>
+
+<br /><br />
 
 ---
 
-<br />
+<br /><br />
