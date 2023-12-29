@@ -8,6 +8,23 @@ GitKracker is a license key generator for the program GitKracken that was develo
 
 <br />
 
+---
+
+<br />
+
+**NOTE (MacOS):**
+```
+I do not use MacOS. When I write documentation, I liked to go through step-by-step to ensure the information is right. If anyone wants to write up a MacOS set of instructions that are accurate, they can be added here.
+
+The patches however, are compatible with Mac. You may be able to follow the Linux instructions and get a good idea of what you need to do with MacOS.
+```
+
+<br />
+
+---
+
+<br />
+
 <br />
 
 <div align="center">
