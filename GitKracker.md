@@ -126,7 +126,7 @@ There are two options for patching GitKracken, you can choose the one you wish t
 <br />
 
 #### Option 1 - Patcher
-Before completing these steps, ensure you following the steps in the [previous section](#gitkracker-desktop-client). You must have GitKracken installed and fully closed before you continue.
+Before completing these steps, ensure you following the steps in the [previous section](#gitkraken-desktop-client). You must have GitKracken installed and fully closed before you continue.
 
 This method has you patch your copy of GitKracken using an included patcher script which requires a few things to be installed.
 
