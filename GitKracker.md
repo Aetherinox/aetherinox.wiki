@@ -702,6 +702,10 @@ Then enter your root password, and then try the `echo` command above, again.
 
 You should now be able to launch the GitKracken Serverless Client and it display in the bottom right that you're now using **Pro**.
 
+<br />
+
+<p align="center"><img style="width: 90%;text-align: center;" src="images/gitkracker/preview-06.png"></p>
+
 <br /><br />
 
 <div align="center">
