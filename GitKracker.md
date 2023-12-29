@@ -428,6 +428,12 @@ node --version
 npm --version
 ```
 
+<br />
+
+<p align="center"><img style="width: 50%;text-align: center;" src="images/gitkracker/howto-02.gif"></p>
+
+<br />
+
 Which should output:
 
 ```shell
