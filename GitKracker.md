@@ -290,7 +290,33 @@ Replace `app-9.11.0` with the version you are installing in case you run this pa
 
 <br />
 
-After the patcher has completed, you can close the window and you should be able to launch GitKraken and see that the license has changed from `Free` to `Pro` in the bottom right corner.
+After the patcher has completed, you may also want to block the official GitKracken servers from communicating with your machine. You can do this by modifying your Windows `Host` file which is located in:
+
+```shell
+%SystemRoot%\System32\Drivers\etc\hosts
+```
+
+Once the file is open, add the following new rule:
+
+```
+0.0.0.0 release.gitkraken.com 
+0.0.0.0 api.gitkraken.com 
+0.0.0.0 gloapi.gitkraken.com 
+```
+
+If you want to add this new rule without having to manually open the file, open your Windows Terminal, Command Prompt, or Powershell and copy the multi-line command below, and then paste it into your opened Terminal:
+
+```shell
+(
+echo.
+echo # GitKraken Block Host
+echo 0.0.0.0 release.gitkraken.com
+echo 0.0.0.0 api.gitkraken.com 
+echo 0.0.0.0 gloapi.gitkraken.com 
+)>"%SystemRoot%\System32\Drivers\etc\hosts"
+```
+
+You should now be able to launch the GitKracken Client and it display in the bottom right that you're now using **Pro**.
 
 <br />
 
@@ -501,7 +527,39 @@ The patcher will also create a backup of your original app.asar file and place t
 /usr/share/gitkraken/resources/app.asar.XXXXXXXXXXXX.backup
 ```
 
-After the patcher has completed, you can close the window and you should be able to launch GitKraken and see that the license has changed from Free to Pro in the bottom right corner.
+<br />
+
+After the patcher has completed, you may also want to block the official GitKracken servers from communicating with your machine. You can do this by modifying your Windows `Host` file which is located in:
+
+```shell
+/etc/hosts
+```
+
+Once the file is open, add the following new rule:
+
+```
+0.0.0.0 release.gitkraken.com 
+0.0.0.0 api.gitkraken.com 
+0.0.0.0 gloapi.gitkraken.com 
+```
+
+If you want to add this new rule without having to manually open the file, open your Linux Terminal and copy the command below, and then paste it into your opened Terminal:
+
+```shell
+echo "0.0.0.0 release.gitkraken.com" | sudo tee /etc/hosts
+echo "0.0.0.0 api.gitkraken.com " | sudo tee /etc/hosts
+echo "0.0.0.0 gloapi.gitkraken.com  " | sudo tee /etc/hosts
+```
+
+If you get a **Permission Denied** error, execute the command:
+
+```shell
+su
+```
+
+Then enter your root password, and then try the `echo` command above, again.
+
+You should now be able to launch the GitKracken Client and it display in the bottom right that you're now using **Pro**.
 
 <br />
 
@@ -554,7 +612,33 @@ Then paste the `app.asar` file you copied in the steps above. This should patch 
 
 <br />
 
-Launch GitKracken, and you should now see **Pro** in the bottom right corner:
+After the patcher has completed, you may also want to block the official GitKracken servers from communicating with your machine. You can do this by modifying your Windows `Host` file which is located in:
+
+```shell
+%SystemRoot%\System32\Drivers\etc\hosts
+```
+
+Once the file is open, add the following new rule:
+
+```
+0.0.0.0 release.gitkraken.com 
+0.0.0.0 api.gitkraken.com 
+0.0.0.0 gloapi.gitkraken.com 
+```
+
+If you want to add this new rule without having to manually open the file, open your Windows Terminal, Command Prompt, or Powershell and copy the multi-line command below, and then paste it into your opened Terminal:
+
+```shell
+(
+echo.
+echo # GitKraken Block Host
+echo 0.0.0.0 release.gitkraken.com
+echo 0.0.0.0 api.gitkraken.com 
+echo 0.0.0.0 gloapi.gitkraken.com 
+)>"%SystemRoot%\System32\Drivers\etc\hosts"
+```
+
+You should now be able to launch the GitKracken Client and it display in the bottom right that you're now using **Pro**.
 
 <br />
 
