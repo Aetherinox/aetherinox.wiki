@@ -27,14 +27,14 @@ GitKracker is a license key generator for the program GitKracken that was develo
 ## Table of Contents <!-- omit from toc -->
 - [Compatibility](#compatibility)
 - [Clients](#clients)
-  - [GitKraken Desktop Client](#gitkraken-desktop-client)
+  - [Desktop Client](#desktop-client)
     - [Windows](#windows)
       - [Option 1 - Patcher](#option-1---patcher)
       - [Option 2 - Prepatched](#option-2---prepatched)
     - [Linux](#linux)
       - [Option 1 - Patcher](#option-1---patcher-1)
       - [Option 2 - Prepatched](#option-2---prepatched-1)
-  - [GitKracker On-Premise Serverless Client](#gitkracker-on-premise-serverless-client)
+  - [On-Premise Serverless Client](#on-premise-serverless-client)
     - [Windows](#windows-1)
     - [Linux](#linux-1)
 
@@ -69,12 +69,12 @@ The following is a list of available GitKracken clients you can pick from.
 
 | Client | Desc | View Instructions |
 | --- | --- | --- |
-| [GitKraken Desktop Client](#gitkraken-desktop-client) | Normal client that most users will want to utilize | [here](#gitkraken-desktop-client)
-| [GitKraken Serverless Client](#gitkracker-on-premise-serverless-client) | For teams and enterprises who work in a disconnected development environment | [here](#gitkracker-on-premise-serverless-client)
+| [GitKraken Desktop Client](#desktop-client) | Normal client that most users will want to utilize | [here](#desktop-client)
+| [GitKraken Serverless Client](#on-premise-serverless-client) | For teams and enterprises who work in a disconnected development environment | [here](#on-premise-serverless-client)
 
 <br />
 
-## GitKraken Desktop Client
+## Desktop Client
 The GitKraken Desktop Client is the normal client that most users will want to utilize. It is a fully functioning alternative to the other popular Git client [Github Desktop](https://desktop.github.com/)
 
 If you are unsure of which client to install, then this Desktop client is very likely the one you'll want.
@@ -126,7 +126,7 @@ There are two options for patching GitKracken, you can choose the one you wish t
 <br />
 
 #### Option 1 - Patcher
-Before completing these steps, ensure you following the steps in the [previous section](#gitkraken-desktop-client). You must have GitKracken installed and fully closed before you continue.
+Before completing these steps, ensure you following the steps in the [previous section](#desktop-client). You must have GitKracken installed and fully closed before you continue.
 
 This method has you patch your copy of GitKracken using an included patcher script which requires a few things to be installed.
 
@@ -341,7 +341,7 @@ You should now be able to launch the GitKracken Client and it display in the bot
 
 <br />
 
-Before completing these steps, ensure you following the steps in the [previous section](#gitkraken-desktop-client). You must have GitKracken installed and fully closed before you continue.
+Before completing these steps, ensure you following the steps in the [previous section](#desktop-client). You must have GitKracken installed and fully closed before you continue.
 
 <br />
 
@@ -688,8 +688,8 @@ You should now be able to launch the GitKracken Client and it display in the bot
 
 <br /><br />
 
-## GitKracker On-Premise Serverless Client
-GitKraken Client On-Premise Serverless (also known as GitKraken Stand-Alone or simply GitKraken Serverless) is built for teams and enterprises who work in a disconnected development environment. You get most of the same core GitKraken features, along with these additional benefits:
+## On-Premise Serverless Client
+**GitKraken Client On-Premise Serverless** (also known as GitKraken Stand-Alone or simply GitKraken Serverless) is built for teams and enterprises who work in a disconnected development environment. You get most of the same core GitKraken features, along with these additional benefits:
 
 - For use without internet
 - No account creation required
