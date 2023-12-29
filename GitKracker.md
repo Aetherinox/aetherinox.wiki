@@ -295,7 +295,7 @@ After the patcher has completed, you can close the window and you should be able
 
 <br />
 
-Before completing these steps, ensure you following the steps in the [previous section](#gitkracker-desktop-client). You must have GitKracken installed and fully closed before you continue.
+Before completing these steps, ensure you following the steps in the [previous section](#gitkraken-desktop-client). You must have GitKracken installed and fully closed before you continue.
 
 <br />
 
