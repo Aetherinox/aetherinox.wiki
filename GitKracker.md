@@ -27,7 +27,7 @@ GitKracker is a license key generator for the program GitKracken that was develo
 ## Table of Contents <!-- omit from toc -->
 - [Compatibility](#compatibility)
 - [Clients](#clients)
-  - [GitKracker Desktop Client](#gitkracker-desktop-client)
+  - [GitKraken Desktop Client](#gitkraken-desktop-client)
     - [Windows](#windows)
         - [Option 1 - NodeJS Patcher](#option-1---nodejs-patcher)
       - [Option 2 - Install Prepatched File](#option-2---install-prepatched-file)
@@ -67,9 +67,14 @@ GitKracker has been tested and works with the following versions of GitKracken:
 # Clients
 The following is a list of available GitKracken clients you can pick from.
 
+| Client | Desc | View Instructions |
+| --- | --- | --- |
+| [GitKraken Desktop Client](#gitkraken-desktop-client) | Normal client that most users will want to utilize | [here](#gitkraken-desktop-client)
+| [GitKraken Serverless Client](#gitkracker-on-premise-serverless-client) | For teams and enterprises who work in a disconnected development environment | [here](#gitkracker-on-premise-serverless-client)
+
 <br />
 
-## GitKracker Desktop Client
+## GitKraken Desktop Client
 The GitKraken Desktop Client is the normal client that most users will want to utilize. It is a fully functioning alternative to the other popular Git client [Github Desktop](https://desktop.github.com/)
 
 If you are unsure of which client to install, then this Desktop client is very likely the one you'll want.
