@@ -520,6 +520,11 @@ GitKraken Client On-Premise Serverless (also known as GitKraken Stand-Alone or s
 
 <br />
 
+**A Note About The License Generator Included:**
+It was not developed by Aetherinox. I have used it, but the internal components of it are unknown. From the checks I've done on the file, it appears safe and makes no outside calls to any servers / websites. Windows Defender will however hit on this file, so if you transfer it to your computer, you may have to add an exception rule / allow it.
+
+<br />
+
 To install this client, execute one of the below files. They are located in the package you downloaded with the patcher:
 
 | OS | Setup File |
