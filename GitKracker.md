@@ -2,7 +2,8 @@
 This section explains how to setup and use GitKracker.
 GitKracker is a license key generator for the program GitKracken that was developed using `NodeJS` and `Yarn`.
 
-
+<br />
+<br />
 
 <div align="center">
 
