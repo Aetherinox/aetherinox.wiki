@@ -540,7 +540,7 @@ To install this client, execute one of the below files. They are located in the 
 | --- | --- |
 | Linux <br> <sup>Ubuntu LTS 18.04+, Debian 9+</sup> | `GitKraken v9.11.0 (Aetherx)\GitKraken\Serverless Client\GitKraken-v9.11.0-Serverless-linux-x64.deb` |
 | Linux <br> <sup>RHEL 7+, CentOS 7+, Fedora 34+</sup> | `GitKraken v9.11.0 (Aetherx)\GitKraken\Serverless Client\GitKraken-v9.11.0-Serverless-linux-x64.rpm` |
-| Linux <br> <sup>Ubuntu LTS 18.04+, Debian 9+</sup> | `GitKraken v9.11.0 (Aetherx)\GitKraken\Serverless Client\GitKraken-v9.11.0-linux-x64.tar.gz` |
+| Linux <br> <sup>Ubuntu LTS 18.04+, Debian 9+</sup> | `GitKraken v9.11.0 (Aetherx)\GitKraken\Serverless Client\GitKraken-v9.11.0-Serverless-linux-x64.tar.gz` |
 | MacOS OSX 10 <br> <sup>Intel</sup> | `GitKraken v9.11.0 (Aetherx)\GitKraken\Serverless Client\GitKraken-v9.11.0-Serverless-macosx10-x64.dmg` |
 | MacOS OSX 11 <br> <sup>Apple Silicon</sup> | `GitKraken v9.11.0 (Aetherx)\GitKraken\Serverless Client\GitKraken-v9.11.0-Serverless-macosx11-x64.dmg` |
 | Windows <br> <sup>64-bit</sup>| `GitKraken v9.11.0 (Aetherx)\GitKraken\Serverless Client\GitKraken-v9.11.0-Serverless-windows-x64.exe` |
