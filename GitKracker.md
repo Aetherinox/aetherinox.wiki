@@ -29,7 +29,7 @@ GitKracker is a license key generator for the program GitKracken that was develo
 - [Clients](#clients)
   - [GitKraken Desktop Client](#gitkraken-desktop-client)
     - [Windows](#windows)
-        - [Option 1 - NodeJS Patcher](#option-1---nodejs-patcher)
+      - [Option 1 - NodeJS Patcher](#option-1---nodejs-patcher)
       - [Option 2 - Install Prepatched File](#option-2---install-prepatched-file)
     - [Linux](#linux)
       - [Option 1 - NodeJS Patcher](#option-1---nodejs-patcher-1)
@@ -125,7 +125,7 @@ There are two options for patching GitKracken, you can choose the one you wish t
 <br />
 <br />
 
-##### Option 1 - NodeJS Patcher
+#### Option 1 - NodeJS Patcher
 Before completing these steps, ensure you following the steps in the [previous section](#gitkracker-desktop-client). You must have GitKracken installed and fully closed before you continue.
 
 This method has you patch your copy of GitKracken using an included patcher script which requires a few things to be installed.
