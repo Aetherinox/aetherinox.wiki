@@ -575,7 +575,7 @@ cd X:\Path\To\Binary\License.exe
 Then execute the binary file with the following syntax to generate a new license key:
 
 ```shell
-./keygen.exe "Your Name" 1
+./License.exe "Your Name" 1
 ```
 
 The command above requires your `name` and `number of users` that the license is valid for. In most cases, just enter `1`.
