@@ -235,7 +235,7 @@ This should install everything you need to now run the patcher.
 Once again, make sure you have a Powershell window open that is ran as Administrator and change directories to the folder where the patcher exists.
 
 ```shell
-cd x:\GitKraken v9.11.0 (Aetherx)\Desktop Client\Patch\Patcher\
+cd x:\path\to\GitKraken v9.11.0 (Aetherx)\GitKraken\Desktop Client\Patch\Patcher\
 ```
 
 Replace `x` with the drive you downloaded the files to. Then execute the yarn command to build:
@@ -302,7 +302,7 @@ Before completing these steps, ensure you following the steps in the [previous s
 Your download should have included a pre-patched file called `app.asar` which is located in:
 
 ```
-GitKraken v9.11.0 (Aetherx)\Desktop Client\Patch\Prepatched\app.asar
+GitKraken v9.11.0 (Aetherx)\GitKraken\Desktop Client\Patch\Prepatched\Windows\app.asar
 ```
 
 <br />
@@ -432,7 +432,7 @@ If you don't have GitKraken installed and attempt to run the patcher, you will r
 Change directories in terminal to the location where you have the patcher:
 
 ```shell
-cd "\path\to\GitKraken v9.11.0 (Aetherx)\Desktop Client\Patch\Patcher"
+cd "/GitKraken v9.11.0 (Aetherx)/GitKraken/Desktop Client/Patch/Prepatched/Linux/"
 ```
 
 and then execute the yarn command to build:
@@ -495,7 +495,7 @@ Before completing these steps, ensure you following the steps in the [previous s
 Your download should have included a pre-patched file called `app.asar` which is located in:
 
 ```
-GitKraken v9.11.0 (Aetherx)\Desktop Client\Patch\Prepatched\app.asar
+/GitKraken v9.11.0 (Aetherx)/GitKraken/Desktop Client/Patch/Prepatched/Linux/app.asar
 ```
 
 <br />
@@ -572,7 +572,7 @@ Next, depending on your operating system, follow the instructions below:
 You must apply the license key file. Navigate to the `Patch` folder and copy the `License` binary located in:
 
 ```shell
-GitKraken v9.11.0 (Aetherx)\Serverless Client\Patch\Windows\License.exe
+GitKraken v9.11.0 (Aetherx)\GitKraken\Serverless Client\Patch\Windows\License.exe
 ```
 
 Paste the binary file in any folder, and then launch your operating system's `Terminal`, `Command Prompt`, or `Powershell`.
@@ -642,7 +642,7 @@ You should now be able to launch the GitKracken Serverless Client and it display
 You must apply the license key file. Navigate to the `Patch` folder and copy the `License` binary located in:
 
 ```shell
-GitKraken v9.11.0 (Aetherx)\Serverless Client\Patch\Linux\License
+GitKraken v9.11.0 (Aetherx)\GitKraken\Serverless Client\Patch\Linux\License
 ```
 
 Paste the binary file in any folder, and then launch your operating system's `Terminal`, `Command Prompt`, or `Powershell`.
