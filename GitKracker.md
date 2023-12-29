@@ -83,6 +83,8 @@ There are two options for patching GitKracken, you can choose the one you wish t
 <br />
 
 ##### Option 1 - NodeJS Patcher
+Before completing these steps, ensure you following the steps in the [previous section](#gitkracker-desktop-client). You must have GitKracken installed and fully closed before you continue.
+
 This method has you patch your copy of GitKracken using an included patcher script which requires a few things to be installed.
 
 First, install `NodeJS`. You can install it either by downloading the install script, or by opening Powershell as an Administrator and running a few commands.
@@ -193,9 +195,13 @@ Once again, make sure you have a Powershell window open that is ran as Administr
 cd x:\GitKraken v9.11.0 (Aetherx)\Desktop Client\Patch\Patcher\
 ```
 
-Replace `x` with the drive you downloaded the files to.
+Replace `x` with the drive you downloaded the files to. Then execute the yarn command to build:
 
-Finally, execute the patcher with the command:
+```shell
+yarn build
+```
+
+And finally, run the patcher:
 
 ```shell
 yarn gitkracker patch
@@ -235,6 +241,10 @@ After the patcher has completed, you can close the window and you should be able
 
 ##### Option 2 - Install Prepatched File
 <sup>**WARNING**: This method only works if you have install `GitKracken v9.11.0`. If you install GitKracken using an installer you downloaded from GitKracken's official website and the version number is different; you cannot use this method. You must use the [NodeJS Patcher option](#option-1---nodejs-patcher) above and patch your own new version.</sup>
+
+<br />
+
+Before completing these steps, ensure you following the steps in the [previous section](#gitkracker-desktop-client). You must have GitKracken installed and fully closed before you continue.
 
 <br />
 
@@ -280,6 +290,8 @@ There are two options for patching GitKracken, you can choose the one you wish t
 <br />
 
 ##### Option 1 - NodeJS Patcher
+Before completing these steps, ensure you following the steps in the [previous section](#gitkracker-desktop-client). You must have GitKracken installed and fully closed before you continue.
+
 This method has you patch your copy of GitKracken using an included patcher script which requires a few things to be installed.
 
 First, install `NodeJS`. You can install it either by downloading the install script, or by opening the Linux Terminal and running a few commands.
@@ -372,6 +384,10 @@ After the patcher has completed, you can close the window and you should be able
 
 ##### Option 2 - Install Prepatched File
 <sup>**WARNING**: This method only works if you have install `GitKracken v9.11.0`. If you install GitKracken using an installer you downloaded from GitKracken's official website and the version number is different; you cannot use this method. You must use the [NodeJS Patcher option](#option-1---nodejs-patcher-1) above and patch your own new version.</sup>
+
+<br />
+
+Before completing these steps, ensure you following the steps in the [previous section](#gitkracker-desktop-client). You must have GitKracken installed and fully closed before you continue.
 
 <br />
 
