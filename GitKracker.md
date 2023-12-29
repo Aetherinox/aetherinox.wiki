@@ -569,18 +569,10 @@ Next, depending on your operating system, follow the instructions below:
 
 ### Windows
 
-You must apply the license key file. Navigate to the `Patch` folder and copy the `License` binary located in:
+You must activate the `License.exe` binary file and generate a license key file. With Powershell open, navigate to the `Patch` folder:
 
 ```shell
-GitKraken v9.11.0 (Aetherx)\GitKraken\Serverless Client\Patch\Windows\License.exe
-```
-
-Paste the binary file in any folder, and then launch your operating system's `Terminal`, `Command Prompt`, or `Powershell`.
-
-In your newly opened terminal window, change directories to the folder where you just pasted the copied binary file.
-
-```shell
-cd X:\Path\To\Binary\License.exe
+cd x:\path\to\GitKraken v9.11.0 (Aetherx)\GitKraken\Serverless Client\Patch\Windows\
 ```
 
 Then execute the binary file with the following syntax to generate a new license key:
@@ -639,21 +631,13 @@ You should now be able to launch the GitKracken Serverless Client and it display
 
 ### Linux
 
-You must apply the license key file. Navigate to the `Patch` folder and copy the `License` binary located in:
+You must activate the `License` binary file and generate a license key file. With your Terminal open, navigate to the `Patch` folder:
 
 ```shell
-GitKraken v9.11.0 (Aetherx)\GitKraken\Serverless Client\Patch\Linux\License
+cd /GitKraken v9.11.0 (Aetherx)/GitKraken/Serverless Client/Patch/Linux/
 ```
 
-Paste the binary file in any folder, and then launch your operating system's `Terminal`, `Command Prompt`, or `Powershell`.
-
-In your newly opened terminal window, change directories to the folder where you just pasted the copied binary file.
-
-```shell
-cd /home/username/Path/To/Binary/License
-```
-
-Then set the license binary to be `executable` by running the command:
+Then set the `License` binary to be `executable` by running the command:
 ```shell
 chmod +x License
 ```
